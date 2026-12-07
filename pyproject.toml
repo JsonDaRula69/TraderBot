@@ -18,7 +18,7 @@ dependencies = [
     "onnxruntime==1.23.2",
     "pydantic>=2.14.0",
     "rich>=15.0.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
     "websockets>=17.2",
 ]
 
